@@ -1,0 +1,416 @@
+{
+  "meta": {
+    "title": "Aarav Malhotra weds Diya Sharma - Wedding Invitation",
+    "description": "Two hearts one journey a lifetime together. Join us in celebrating the wedding of Aarav and Diya at ITC Rajputana, Jaipur.",
+    "themeColor": "#f7e6ea",
+    "defaultLanguage": "en"
+  },
+
+  "couple": {
+    "groomShort": "Aarav",
+    "brideShort": "Diya",
+    "groomName": "Aarav Malhotra",
+    "brideName": "Diya Sharma",
+    "groomFullName": "Aarav Rajesh Malhotra",
+    "brideFullName": "Diya Anil Sharma",
+    "tagline": "Two hearts, one journey, a lifetime together",
+    "welcomeMessage": "Together with our families, we invite you to celebrate our wedding."
+  },
+
+  "intro": {
+    "shloka": "॥ श्री गणेशाय नमः ॥",
+    "badge": "Royal Wedding Invitation",
+    "coupleSeparator": "&",
+    "openButton": "Open Invitation",
+    "featherImage": "assets/images/peacock-feather.webp",
+    "featherAlt": "Peacock Feather"
+  },
+
+  "families": {
+    "groomLabelKey": "groomFamily",
+    "groomParents": ["Mr. Rajesh Malhotra", "Mrs. Sunita Malhotra"],
+    "brideLabelKey": "brideFamily",
+    "brideParents": ["Mr. Anil Sharma", "Mrs. Kavita Sharma"]
+  },
+
+  "wedding": {
+    "date": "2027-02-13",
+    "displayDate": "13 February 2027",
+    "day": "Saturday",
+    "time": "7:30 PM",
+    "timezone": "+05:30",
+    "countdownTarget": "2027-02-13T19:30:00+05:30",
+    "countdownEnabled": true
+  },
+
+  "venue": {
+    "name": "ITC Rajputana",
+    "address": "Palace Road, Jaipur, Rajasthan",
+    "city": "Jaipur, Rajasthan",
+    "googleMapsUrl": "https://maps.app.goo.gl/eRd3jGHYosnt9iRY9",
+    "mapEmbedUrl": ""
+  },
+
+  "calendar": {
+    "month": 2,
+    "year": 2027,
+    "weekdays": ["S", "M", "T", "W", "T", "F", "S"],
+    "daysInMonth": 28,
+    "startOffset": 1,
+    "highlights": [
+      { "day": 11, "className": "special", "title": "Ring Ceremony" },
+      { "day": 12, "className": "special", "title": "Haldi & Mehendi" },
+      { "day": 13, "className": "wedding-day", "title": "Wedding Day!" },
+      { "day": 14, "className": "special", "title": "Grand Reception" }
+    ]
+  },
+
+  "countdown": {
+    "labels": {
+      "days": "Days",
+      "hours": "Hours",
+      "minutes": "Mins",
+      "seconds": "Secs"
+    }
+  },
+
+  "events": [
+    {
+      "name": "Ring Ceremony",
+      "badge": "11 Feb • 7:00 PM",
+      "date": "2027-02-11",
+      "time": "7:00 PM",
+      "venue": "The Leela Palace, Jaipur",
+      "address": "The Leela Palace, Jaipur",
+      "notes": "An intimate evening with close family & friends. Dress code: Indo-western.",
+      "mapUrl": "https://maps.app.goo.gl/vYwPjhkCKCXgwDvY8",
+      "image": "assets/images/events/ring-ceremony.webp",
+      "featured": false,
+      "enabled": true
+    },
+    {
+      "name": "Haldi Ceremony",
+      "badge": "12 Feb • 10:00 AM",
+      "date": "2027-02-12",
+      "time": "10:00 AM",
+      "venue": "Rambagh Palace, Jaipur",
+      "address": "Rambagh Palace, Jaipur",
+      "notes": "Wear yellow & come ready to get messy! Old clothes recommended.",
+      "mapUrl": "https://maps.app.goo.gl/vvvg14pmSqCrDvbE7",
+      "image": "assets/images/events/haldi.webp",
+      "featured": false,
+      "enabled": true
+    },
+    {
+      "name": "Mehendi Night",
+      "badge": "12 Feb • 4:00 PM",
+      "date": "2027-02-12",
+      "time": "4:00 PM",
+      "venue": "Hilton Hotel, Jaipur",
+      "address": "Hilton Hotel, Jaipur",
+      "notes": "Henna artists will be there all afternoon. Dress code: Shades of green.",
+      "mapUrl": "https://maps.app.goo.gl/JXdmFd8fPf7Tvz1WA",
+      "image": "assets/images/events/mehendi.webp",
+      "featured": false,
+      "enabled": true
+    },
+    {
+      "name": "Sangeet Night",
+      "badge": "12 Feb • 8:00 PM",
+      "date": "2027-02-12",
+      "time": "8:00 PM",
+      "venue": "Hilton Hotel, Jaipur",
+      "address": "Hilton Hotel, Jaipur",
+      "notes": "A night of music, dance & surprise performances. Dress code: Glitz & sparkle.",
+      "mapUrl": "https://maps.app.goo.gl/vYwPjhkCKCXgwDvY8",
+      "image": "assets/images/events/sangeet.webp",
+      "featured": false,
+      "enabled": true
+    },
+    {
+      "name": "Wedding Ceremony",
+      "badge": "13 Feb • 7:30 PM",
+      "date": "2027-02-13",
+      "time": "7:30 PM",
+      "venue": "ITC Rajputana, Jaipur",
+      "address": "Palace Road, Jaipur, Rajasthan",
+      "notes": "Baraat begins at 6:30 PM at the palace gate. Dress code: Traditional Indian.",
+      "mapUrl": "https://maps.app.goo.gl/eRd3jGHYosnt9iRY9",
+      "image": "assets/images/events/wedding-ceremony.webp",
+      "featured": true,
+      "enabled": true
+    },
+    {
+      "name": "Grand Reception",
+      "badge": "14 Feb • 8:00 PM",
+      "date": "2027-02-14",
+      "time": "8:00 PM",
+      "venue": "The Oberoi Rajvilas, Jaipur",
+      "address": "The Oberoi Rajvilas, Jaipur",
+      "notes": "Dinner and celebrations to close the royal weekend. Dress code: Formal.",
+      "mapUrl": "https://maps.app.goo.gl/ruAbzfe1v5wJgMzGA",
+      "image": "assets/images/events/reception.webp",
+      "featured": false,
+      "enabled": true
+    }
+  ],
+
+  "story": [
+    {
+      "date": "14 March 2021",
+      "title": "How We Met",
+      "description": "A mutual friend's birthday, one shared table and a conversation that never really ended.",
+      "image": "assets/images/photo_1.webp"
+    },
+    {
+      "date": "2 April 2021",
+      "title": "First Date",
+      "description": "Coffee that turned into dinner, then a long walk because neither of us wanted the evening to end.",
+      "image": "assets/images/photo_2.webp"
+    },
+    {
+      "date": "20 August 2025",
+      "title": "The Proposal",
+      "description": "On a quiet beach in Goa at sunset, Aarav went down on one knee. Diya said yes before he finished!",
+      "image": "assets/images/photo_3.webp"
+    },
+    {
+      "date": "5 October 2025",
+      "title": "Families Met",
+      "description": "Two families, one long lunch and endless laughter. That was the day it all felt real.",
+      "image": "assets/images/photo_4.webp"
+    }
+  ],
+
+  "gallery": [
+    { "image": "assets/images/photo_1.webp", "alt": "Gallery Photo 1" },
+    { "image": "assets/images/photo_2.webp", "alt": "Gallery Photo 2" },
+    { "image": "assets/images/photo_3.webp", "alt": "Gallery Photo 3" },
+    { "image": "assets/images/photo_4.webp", "alt": "Gallery Photo 4" },
+    { "image": "assets/images/photo_5.webp", "alt": "Gallery Photo 5" },
+    { "image": "assets/images/photo_6.webp", "alt": "Gallery Photo 6" },
+    { "image": "assets/images/couple.webp", "alt": "Gallery Photo 7" }
+  ],
+
+  "rsvp": {
+    "nameLabel": "Your Name",
+    "namePlaceholder": "e.g. Rahul Verma",
+    "guestsLabel": "Number of Guests",
+    "guestOptions": [
+      { "value": "1", "label": "1 Guest" },
+      { "value": "2", "label": "2 Guests", "selected": true },
+      { "value": "3", "label": "3 Guests" },
+      { "value": "4", "label": "4 Guests" },
+      { "value": "5+", "label": "5+ Guests (Family)" }
+    ],
+    "attendingLabel": "Joyfully attending",
+    "declinedLabel": "Regretfully declines",
+    "messageLabel": "Message for the Couple",
+    "messagePlaceholder": "Wishing you both a lifetime of love...",
+    "termsLink": "RSVP terms & conditions",
+    "submitText": "Submit RSVP",
+    "successTitle": "Thank you! ✨",
+    "successMessage": "Your RSVP has been received with warm gratitude. We look forward to celebrating with you!",
+    "errorMessage": "Something went wrong. Please try again or contact us directly.",
+    "endpoint": ""
+  },
+
+  "thankYou": {
+    "message": "Your presence and blessings will make our special day even more memorable.",
+    "signature": "Aarav & Diya",
+    "backToTop": "Back to Top"
+  },
+
+  "media": {
+    "backgroundMusic": "assets/music/soothing_bless.mp3",
+    "musicVolume": 0.7,
+    "flowersImage": "assets/images/right-side-flowers.webp",
+    "heroImage": "assets/images/couple.webp"
+  },
+
+  "contact": {
+    "groomPhone": "+919876543210",
+    "bridePhone": "+919876543211",
+    "whatsappNumber": "+919876543210"
+  },
+
+  "palaces": [
+    {
+      "id": "theme-1",
+      "bg": "assets/images/base-1-mobile.webp",
+      "arch": "assets/images/media_1787051662761.webp",
+      "archClass": "mahal-image",
+      "gradient": "linear-gradient(135deg, rgba(255, 240, 245, 0.35) 0%, rgba(243, 210, 223, 0.35) 100%)"
+    },
+    {
+      "id": "theme-2",
+      "bg": "assets/images/base-2-mobile.webp",
+      "arch": "assets/images/arch-india-gate.webp",
+      "archClass": "mahal-image-lower",
+      "gradient": "linear-gradient(135deg, rgba(253, 244, 240, 0.35) 0%, rgba(238, 213, 202, 0.35) 100%)"
+    },
+    {
+      "id": "theme-3",
+      "bg": "assets/images/base-3-mobile.webp",
+      "arch": "assets/images/mahal.webp",
+      "archClass": "mahal-image-lower",
+      "gradient": "linear-gradient(135deg, rgba(253, 238, 244, 0.35) 0%, rgba(245, 203, 221, 0.35) 100%)"
+    },
+    {
+      "id": "theme-4",
+      "bg": "assets/images/base-4-mobile.webp",
+      "arch": "assets/images/media_1787051664439.webp",
+      "archClass": "mahal-image",
+      "gradient": "linear-gradient(135deg, rgba(252, 251, 248, 0.35) 0%, rgba(228, 226, 222, 0.35) 100%)"
+    },
+    {
+      "id": "theme-5",
+      "bg": "assets/images/base-5-mobile.webp",
+      "arch": "assets/images/media_1787051669265.webp",
+      "archClass": "mahal-image",
+      "gradient": "linear-gradient(135deg, rgba(247, 240, 250, 0.35) 0%, rgba(223, 209, 234, 0.35) 100%)"
+    },
+    {
+      "id": "theme-6",
+      "bg": "assets/images/base-6-mobile.webp",
+      "arch": "assets/images/media_1787051677037.webp",
+      "archClass": "mahal-image",
+      "gradient": "linear-gradient(135deg, rgba(253, 253, 240, 0.35) 0%, rgba(235, 225, 181, 0.35) 100%)"
+    },
+    {
+      "id": "theme-7",
+      "bg": "assets/images/base-7-mobile.webp",
+      "arch": "assets/images/arch-jodhpur.webp",
+      "archClass": "mahal-image-lower",
+      "gradient": "linear-gradient(135deg, rgba(255, 248, 242, 0.35) 0%, rgba(245, 220, 205, 0.35) 100%)"
+    }
+  ],
+
+  "settings": {
+    "showCountdown": true,
+    "showEvents": true,
+    "showStory": true,
+    "showGallery": true,
+    "showFamilies": true,
+    "showRSVP": true,
+    "showMap": true,
+    "showMusic": true,
+    "showLanguageSwitcher": true,
+    "enabledLanguages": ["en", "hi", "gu", "pa"]
+  },
+
+  "languages": {
+    "en": {
+      "name": "English",
+      "label": "English",
+      "translations": {
+        "tagline": "Two hearts one journey a lifetime together",
+        "weds": "weds",
+        "scrollToBegin": "Scroll to begin",
+        "switchPalaces": "Swipe to Switch Palaces",
+        "dateTitle": "Date & Time",
+        "dateSubtitle": "When we will tie the knot",
+        "countdownTitle": "The Countdown",
+        "countdownSubtitle": "Counting down to our big day",
+        "eventsTitle": "Wedding Events",
+        "eventsSubtitle": "Join us for the celebrations",
+        "storyTitle": "Our Story",
+        "storySubtitle": "How it all began",
+        "galleryTitle": "Photo Gallery",
+        "gallerySubtitle": "Capturing our best moments",
+        "familiesTitle": "Our Families",
+        "familiesSubtitle": "With the blessings of our parents",
+        "groomFamily": "GROOM'S FAMILY",
+        "brideFamily": "BRIDE'S FAMILY",
+        "rsvpTitle": "RSVP",
+        "rsvpSubtitle": "Please let us know if you can make it",
+        "thankYouTitle": "Thank You",
+        "thankYouSubtitle": "For your love and support"
+      }
+    },
+    "hi": {
+      "name": "हिन्दी",
+      "label": "हिन्दी (Hindi)",
+      "translations": {
+        "tagline": "दो दिल, एक सफर, उम्र भर का साथ",
+        "weds": "संग",
+        "scrollToBegin": "शुरू करने के लिए स्क्रॉल करें",
+        "switchPalaces": "महल बदलने के लिए स्वाइप करें",
+        "dateTitle": "शुभ लग्न एवं तिथि",
+        "dateSubtitle": "जब हम एक दूजे के होंगे",
+        "countdownTitle": "उल्टी गिनती",
+        "countdownSubtitle": "शुभ विवाह के पावन क्षण",
+        "eventsTitle": "मांगलिक कार्यक्रम",
+        "eventsSubtitle": "हमारे उत्सव में पधारें",
+        "storyTitle": "हमारी कहानी",
+        "storySubtitle": "प्यार की खूबसूरत शुरुआत",
+        "galleryTitle": "तस्वीरों की झलक",
+        "gallerySubtitle": "हमारी प्यारी यादें",
+        "familiesTitle": "हमारे परिवार",
+        "familiesSubtitle": "माता-पिता एवं बड़ों के आशीर्वाद से",
+        "groomFamily": "वर पक्ष",
+        "brideFamily": "वधू पक्ष",
+        "rsvpTitle": "निमंत्रण स्वीकार करें",
+        "rsvpSubtitle": "कृपया अपनी उपस्थिति दर्ज कराएं",
+        "thankYouTitle": "हार्दिक धन्यवाद",
+        "thankYouSubtitle": "आपके असीम स्नेह और आशीर्वाद हेतु"
+      }
+    },
+    "gu": {
+      "name": "ગુજરાતી",
+      "label": "ગુજરાતી (Gujarati)",
+      "translations": {
+        "tagline": "બે હૃદય, એક સફર, જીવનભરનો સાથ",
+        "weds": "સંગે",
+        "scrollToBegin": "શરૂ કરવા માટે સ્ક્રોલ કરો",
+        "switchPalaces": "મહેલ બદલવા માટે સ્વાઇપ કરો",
+        "dateTitle": "તારીખ અને સમય",
+        "dateSubtitle": "લગ્ન પ્રસંગ",
+        "countdownTitle": "કાઉન્ટડાઉન",
+        "countdownSubtitle": "લગ્નના શુભ દિવસ સુધી",
+        "eventsTitle": "શુભ પ્રસંગો",
+        "eventsSubtitle": "અમારા ઉત્સવમાં પધારો",
+        "storyTitle": "અમારી વાર્તા",
+        "storySubtitle": "પ્રેમની શરૂઆત",
+        "galleryTitle": "ફોટો ગેલેરી",
+        "gallerySubtitle": "શ્રેષ્ઠ પળો",
+        "familiesTitle": "અમારા પરિવારો",
+        "familiesSubtitle": "વડીલોના આશીર્વાદ સાથે",
+        "groomFamily": "વર પક્ષ",
+        "brideFamily": "કન્યા પક્ષ",
+        "rsvpTitle": "આરએસવીપી",
+        "rsvpSubtitle": "કૃપા કરીને તમારી ઉપસ્થિતિ જણાવો",
+        "thankYouTitle": "આભાર",
+        "thankYouSubtitle": "તમારા પ્રેમ અને સ્નેહ બદલ"
+      }
+    },
+    "pa": {
+      "name": "ਪੰਜਾਬੀ",
+      "label": "ਪੰਜਾਬੀ (Punjabi)",
+      "translations": {
+        "tagline": "ਦੋ ਦਿਲ, ਇੱਕ ਸਫ਼ਰ, ਸਦਾ ਲਈ ਸਾਥ",
+        "weds": "ਸੰਗ",
+        "scrollToBegin": "ਸ਼ੁਰੂ ਕਰਨ ਲਈ ਸਕ੍ਰੋਲ ਕਰੋ",
+        "switchPalaces": "ਮਹਿਲ ਬਦਲਣ ਲਈ ਸਵਾਈਪ ਕਰੋ",
+        "dateTitle": "ਮਿਤੀ ਅਤੇ ਸਮਾਂ",
+        "dateSubtitle": "ਵਿਆਹ ਦਾ ਸ਼ੁਭ ਦਿਹਾੜਾ",
+        "countdownTitle": "ਕਾਊਂਟਡਾਊਨ",
+        "countdownSubtitle": "ਖ਼ਾਸ ਦਿਨ ਤੱਕ ਦਾ ਸਮਾਂ",
+        "eventsTitle": "ਵਿਆਹ ਦੇ ਸਮਾਗਮ",
+        "eventsSubtitle": "ਖੁਸ਼ੀਆਂ ਵਿੱਚ ਸ਼ਾਮਲ ਹੋਵੋ",
+        "storyTitle": "ਸਾਡੀ ਕਹਾਣੀ",
+        "storySubtitle": "ਪਿਆਰ ਦਾ ਆਗਾਜ਼",
+        "galleryTitle": "ਫ਼ੋਟੋ ਗੈਲਰੀ",
+        "gallerySubtitle": "ਸਾਡੇ ਖ਼ਾਸ ਪਲ",
+        "familiesTitle": "ਸਾਡੇ ਪਰਿਵਾਰ",
+        "familiesSubtitle": "ਵੱਡਿਆਂ ਦੇ ਆਸ਼ੀਰਵਾਦ ਨਾਲ",
+        "groomFamily": "ਲਾੜੇ ਦਾ ਪਰਿਵਾਰ",
+        "brideFamily": "ਲਾੜੀ ਦਾ ਪਰਿਵਾਰ",
+        "rsvpTitle": "ਆਰ.ਐੱਸ.ਵੀ.ਪੀ.",
+        "rsvpSubtitle": "ਕਿਰਪਾ ਕਰਕੇ ਆਪਣੀ ਆਮਦ ਦੱਸੋ",
+        "thankYouTitle": "ਧੰਨਵਾਦ",
+        "thankYouSubtitle": "ਤੁਹਾਡੇ ਪਿਆਰ ਅਤੇ ਅਸੀਸਾਂ ਲਈ"
+      }
+    }
+  }
+}
